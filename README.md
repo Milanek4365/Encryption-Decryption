@@ -9,3 +9,5 @@ Coś w formie messengera
 3. Stworzenie własnego sposobu szyfrowania i rozszyfrowywania albo zaimplementowanie jakiegoś znanego
 4. Sprawdzenie, czy zaszyfrowana wiadomość może być łatwo rozszyfrowana
 5. Połączenie wszystkiego po kolei
+
+Nie znam się kompletnie na wysyłaniu informacji między urządzeniami więc albo mi pokażesz kilka prostych sposobów jak to zrobić c++ albo sam je znajdę
